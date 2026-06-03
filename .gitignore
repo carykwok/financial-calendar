@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+.playwright-cli/
+.superpowers/
+.venv-transcribe/
+output/
+*.wav
+*.zip
+pagedrop-*.json
+docs/
+

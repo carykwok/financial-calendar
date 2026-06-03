@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="16" viewBox="0 0 44 16" fill="none">
+  <defs>
+    <linearGradient id="tagFill" x1="2" y1="3" x2="42" y2="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#141827"/>
+      <stop offset="0.24" stop-color="#26336D"/>
+      <stop offset="0.5" stop-color="#5146D7"/>
+      <stop offset="0.7" stop-color="#7E5AC3"/>
+      <stop offset="0.86" stop-color="#AD7D5A"/>
+      <stop offset="1" stop-color="#D4A64F"/>
+    </linearGradient>
+    <linearGradient id="tagEdge" x1="2" y1="1" x2="42" y2="15" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A89CFF"/>
+      <stop offset="0.42" stop-color="#7D74FF"/>
+      <stop offset="0.72" stop-color="#E8C879"/>
+      <stop offset="1" stop-color="#FFF1B3"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="10" y1="1" x2="24" y2="15" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M7.7 0.5H42.15C42.95 0.5 43.32 1.08 43 1.82L37.55 14.55C37.3 15.13 36.72 15.5 36.08 15.5H1.85C1.02 15.5 0.65 14.9 0.98 14.14L6.3 1.7C6.56 0.98 7.02 0.5 7.7 0.5Z" fill="url(#tagFill)" stroke="url(#tagEdge)"/>
+  <path d="M12 0.95H20.15L14.18 15.05H6.25L12 0.95Z" fill="url(#shine)" opacity="0.3"/>
+  <path d="M36.85 2.35H39.75L35.28 13.65H32.45" stroke="#FFE19A" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+  <text x="21.5" y="8.2" text-anchor="middle" dominant-baseline="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="10" font-weight="600" fill="#FFFFFF">解读</text>
+</svg>
